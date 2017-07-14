@@ -51,7 +51,10 @@ _ONLY a USB to OTG power+**data** cable is required, Pi Zero (W) ONLY_
 
 SSH into the Pi from the host computer
 
-Host can [share internet](http://www.wikihow.com/Share-an-Internet-Connection) with gadget
+Host can [share* internet](http://www.wikihow.com/Share-an-Internet-Connection) with gadget
+
+  * Linux and Mac just work
+  * instructions for [Windows](http://www.circuitbasics.com/raspberry-pi-zero-ethernet-gadget/)
 
 
 ![Raspberry Pi Family Picture](http://raspi.tv/wp-content/uploads/2017/03/Pi-Family-Photo-Master-Feb2017_700.jpg)
