@@ -14,8 +14,7 @@ Requirements:
 
 _A typical computer_
 
-Monitor + Keyboard/Mouse required
-_*and adaptors*_
+Monitor + keyboard/mouse _*AND adapters*_ required
 
 ### Steps
 
@@ -27,7 +26,7 @@ Turn on your new computer
 
 ## Headless
 
-_Monitor + Keyboard/mouse NOT required_
+_Monitor + keyboard/mouse _*NOT*_ required_
 
 ### Additional steps
 
@@ -41,7 +40,7 @@ SSH into the Pi from another computer in the network
 
 ## Gadget Mode
 
-_Only available on Pi Zero (W), Only a USB to OTG power+**data** cable is required_
+_ONLY a USB to OTG power+**data** cable is required, Pi Zero (W) ONLY_
 
 ### More additional steps
 
