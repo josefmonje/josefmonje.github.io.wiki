@@ -45,9 +45,9 @@ _ONLY a USB to OTG power+**data** cable is required, Pi Zero (W) ONLY_
 ### More additional steps
 
 5. /boot/cmdline.txt
-    - `after rootwait` modules-load=dwc2,g_ether
+    - after rootwait `modules-load=dwc2,g_ether`
 6. /boot/config.txt
-    - dtoverlay=dwc2
+    - `dtoverlay=dwc2`
 
 SSH into the Pi from the host computer
 
