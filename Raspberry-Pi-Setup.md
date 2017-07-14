@@ -33,7 +33,7 @@ _Monitor + keyboard/mouse _*NOT*_ required_
 3. /boot/ssh
     - enables ssh
 4. /boot/wpa_supplicant.conf
-    - [wifi settings](https://linux.die.net/man/5/wpa_supplicant.conf) gets copied to /etc/wpa_supplicant/wpa_supplicant.conf
+    - gets copied to /etc/wpa_supplicant/[wpa_supplicant.conf](https://linux.die.net/man/5/wpa_supplicant.conf)
 
 SSH into the Pi from another computer in the network
 
