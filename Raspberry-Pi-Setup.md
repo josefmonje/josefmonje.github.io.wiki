@@ -45,7 +45,7 @@ _ONLY a USB to OTG power+**data** cable is required, Pi Zero (W) ONLY_
 ### More additional steps
 
 5. /boot/cmdline.txt
-    - after rootwait `modules-load=dwc2,g_ether`
+    - `modules-load=dwc2,g_ether` after `rootwait`
 6. /boot/config.txt
     - `dtoverlay=dwc2`
 
@@ -71,6 +71,8 @@ _now what?_
 `sudo apt-get install git`
 
 `sudo shutdown -g now`
+
+Learn basic linux commands!
 
 ***
 
