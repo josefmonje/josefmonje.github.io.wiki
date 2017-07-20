@@ -73,7 +73,7 @@ _now what?_
 
 `sudo apt-get install git`
 
-`sudo shutdown -g now`
+`sudo shutdown -h now`
 
 Learn basic linux commands!
 
