@@ -7,4 +7,5 @@ network={
     scan_ssid=1
     key_mgmt=WPA-PSK
     psk="password"
-}```
+}
+```
