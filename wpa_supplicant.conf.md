@@ -1,4 +1,4 @@
-country=PH
+```country=PH
 # allow frontend (e.g., wpa_cli) to be used by all users in 'wheel' group
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=pi
 #
@@ -8,4 +8,4 @@ network={
     scan_ssid=1
     key_mgmt=WPA-PSK
     psk="password"
-}
+}```
